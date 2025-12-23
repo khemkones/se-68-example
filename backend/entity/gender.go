@@ -5,7 +5,10 @@ import "gorm.io/gorm"
 type Gender struct {
 	gorm.Model
 	Name string
+	korat string
 
 	// 1 gender เป็นเจ้าของได้หลาย Playlist
-	Users []User `gorm:"foreignKey:GenderID"`
+	//Users []User `gorm:"foreignKey:GenderID"`
+	//MIIEIWEFWEFWF
 }
+//PFPWEF,WEFPFWEFWF
